@@ -1,6 +1,19 @@
-// lbc.cpp - NEC (Nilla's Efficient Codec): low-bitrate audio codec with lossless mode.
+/*
+Copyright © 2027 Daniel Berzinskas
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), 
+to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, 
+and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, 
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, 
+WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+*/
+// nec.cpp - NEC (Nilla's Efficient Codec): low-bitrate audio codec with lossless mode.
 //
-// Build:  g++ -O3 -std=c++17 -pthread -o nec lbc.cpp
+// Build:  g++ -O3 -std=c++17 -pthread -o nec nec.cpp
 //         Visual Studio: configuration Release | x64 (C++17). A Debug build is 10-30x slower because of
 //         checked containers and no optimisation; it is not representative of the codec's speed.
 //         -DLBC_NO_GUI builds the command-line codec without the web GUI (no sockets, no threads needed).
